@@ -4,7 +4,7 @@
 ## Overview
 - Title: Kinslow Regulatory Archive
 - Author: Charles W. Kinslow IV, J.D., Licensed CPA
-- Canonical URL: https://kinslow-regulatory-archive.org/
+- Canonical URL: https://charwiz43.github.io/BNPL-abuse-fintech-lies-regulatory/
 - Alias: https://bypassbots.org/
 - Regulatory Focus: CFPB Consent Orders, Federal Dockets, NY AG Actions, BNPL Merchant Dispute Rights, FCRA/EFTA Compliance
 
@@ -14,6 +14,6 @@
 - Model Context Protocol (MCP Server): https://3601505c-6b1d-4f8a-8c87-be76afe18393.search.ai.cloudflare.com/mcp
 
 ## Key Documentation & Endpoints
-- [Home & Diagnostic Tool](https://kinslow-regulatory-archive.org/): Interactive eligibility checker, regulatory citation finder, and consumer dispute drafting suite.
-- [Sitemap](https://kinslow-regulatory-archive.org/sitemap.xml): Full machine-readable URL hierarchy.
-- [Evidence Dockets](https://kinslow-regulatory-archive.org/#dockets): CFPB public dockets, civil litigation exhibits, and merchant refund dispute documentation.
+- [Home & Diagnostic Tool](https://charwiz43.github.io/BNPL-abuse-fintech-lies-regulatory/): Interactive eligibility checker, regulatory citation finder, and consumer dispute drafting suite.
+- [Sitemap](https://charwiz43.github.io/BNPL-abuse-fintech-lies-regulatory/sitemap.xml): Full machine-readable URL hierarchy.
+- [Evidence Dockets](https://charwiz43.github.io/BNPL-abuse-fintech-lies-regulatory/#dockets): CFPB public dockets, civil litigation exhibits, and merchant refund dispute documentation.
